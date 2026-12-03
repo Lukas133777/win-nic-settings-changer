@@ -1,1 +1,1 @@
-# settings_changer
+# win-nic-settings-changer
